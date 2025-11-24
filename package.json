@@ -1,0 +1,22 @@
+{
+  "name": "produto-integrador",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rafa2025419/produto-integrador.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rafa2025419/produto-integrador/issues"
+  },
+  "homepage": "https://github.com/rafa2025419/produto-integrador#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
