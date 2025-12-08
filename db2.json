@@ -1,0 +1,45 @@
+{
+    "grupos" : [
+        {
+            "nome" : "grupo rafa" ,
+            "nome_integrantes" : ["mirela", "joão"],
+            "praça" : "praça dos vosges" ,
+            "lista de materias" : ["cola quente", "fita", "isopor"]
+
+        }, 
+
+        {
+            "nome" : "grupo malcon" ,
+            "nome_integrantes" : ["rafaela", "renata"],
+            "praça" : "praça dos macacos " ,
+            "lista de materias" : ["cola quente", "fita", "isopor", "folha "]
+
+        }, 
+
+        {
+            "nome" : "grupo renata" ,
+            "nome_integrantes" : ["malcon", "isaque"],
+            "praça" : "praça girassol" ,
+            "lista de materias" : ["cola quente", "fita", "isopor", "folha ", "mola"]
+
+        }, 
+
+        {
+            "nome" : "grupo isaque" ,
+            "nome_integrantes" : ["china", "murilo"],
+            "praça" : "praça dos macacos " ,
+            "lista de materias" : ["cola quente", "fita", "isopor", "folha ", "lampada"]
+
+        },
+
+        {
+            "nome" : "grupo todos juntos " ,
+            "nome_integrantes" : ["rafaela", "renata", "malcon", "isaque"],
+            "praça" : "praça do senai " ,
+            "lista de materias" : ["cola quente", "fita", "isopor", "folha ", "arvore"]
+
+        }
+
+
+    ]
+}

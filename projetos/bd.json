@@ -8,7 +8,7 @@
             {"id" : 4,"tipo" : "manual", "valor" : 1.0}
             
     ]},
-        {"id" : 2, "local" : "c", "bicicletas" : [
+        {"id" : 2, "local" : "b", "bicicletas" : [
             {"id" : 5,"tipo" : "eletricidade", "valor" : 2.0},
             {"id" : 6,"tipo" : "manual", "valor" : 1.0},
             {"id" : 7,"tipo" : "eletricidade", "valor" : 2.0},
